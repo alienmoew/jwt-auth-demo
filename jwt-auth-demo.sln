@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{0C40C587-41FC-40B3-83F3-3EFEAA7E5CEC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{EA4D8C69-DFF1-4D37-B762-4FCDC7FD33D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API", "API\API.csproj", "{4B86CB13-7540-4716-835B-5AA7245A7F24}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0C40C587-41FC-40B3-83F3-3EFEAA7E5CEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C40C587-41FC-40B3-83F3-3EFEAA7E5CEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C40C587-41FC-40B3-83F3-3EFEAA7E5CEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C40C587-41FC-40B3-83F3-3EFEAA7E5CEC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA4D8C69-DFF1-4D37-B762-4FCDC7FD33D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA4D8C69-DFF1-4D37-B762-4FCDC7FD33D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA4D8C69-DFF1-4D37-B762-4FCDC7FD33D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA4D8C69-DFF1-4D37-B762-4FCDC7FD33D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B86CB13-7540-4716-835B-5AA7245A7F24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B86CB13-7540-4716-835B-5AA7245A7F24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B86CB13-7540-4716-835B-5AA7245A7F24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B86CB13-7540-4716-835B-5AA7245A7F24}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
